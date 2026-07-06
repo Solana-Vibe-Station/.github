@@ -4,7 +4,7 @@
 
 **High-performance Solana RPC, gRPC streaming, and transaction infrastructure**
 
-[Docs](https://docs.solanavibestation.com) · [Discord](https://discord.gg/dQ9nmAavkB) · [X](https://x.com/solvibestation) · [YouTube](https://www.youtube.com/@solanavibestation)
+[Website](https://www.solanavibestation.com) · [Docs](https://docs.solanavibestation.com) · [Discord](https://discord.gg/dQ9nmAavkB) · [X](https://x.com/solvibestation) · [YouTube](https://www.youtube.com/@solanavibestation)
 
 </div>
 
@@ -34,4 +34,4 @@ Each of these repos is companion code for a video on [our YouTube channel](https
 
 ---
 
-Questions? Join the [Discord](https://discord.gg/dQ9nmAavkB) or email bigj@solanavibestation.com
+Ready to build? [Get started at solanavibestation.com](https://www.solanavibestation.com) · Questions? Join the [Discord](https://discord.gg/dQ9nmAavkB) or email bigj@solanavibestation.com
