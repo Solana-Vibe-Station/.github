@@ -13,7 +13,6 @@
 - **RPC** — multiple tiers including staked connections
 - **Yellowstone gRPC** — low-latency account and transaction streaming
 - **LightSpeed** — prioritized transaction submission
-- **Token intelligence API** — prices, metadata, market data
 - **VPS hosting** — co-located with our nodes
 
 ## Start here
@@ -23,7 +22,6 @@
 | Stream data over gRPC | [grpc-connection-examples](https://github.com/Solana-Vibe-Station/grpc-connection-examples) — 6 languages |
 | Send transactions fast | [lightspeed-sdk-rust](https://github.com/Solana-Vibe-Station/lightspeed-sdk-rust) · [lightspeed-examples](https://github.com/Solana-Vibe-Station/lightspeed-examples) |
 | Benchmark my RPC | [rpc-speed-test](https://github.com/Solana-Vibe-Station/rpc-speed-test) |
-| Use the SVS API | [svs-api-token-dashboard](https://github.com/Solana-Vibe-Station/svs-api-token-dashboard) |
 | Learn Solana dev | [building-on-solana](https://github.com/Solana-Vibe-Station/building-on-solana) and our video tutorial repos |
 
 ## Video tutorials
